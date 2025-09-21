@@ -1,0 +1,15 @@
+{
+  
+	"inputs": [],
+	"servers": {
+		"playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ],
+      "env": {
+        "PATH": "${env:HOME}/.nvm/versions/node/v22.19.0/bin:${env:PATH}"
+      },
+    }
+	}
+}
